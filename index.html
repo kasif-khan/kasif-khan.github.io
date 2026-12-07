@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kasif Khan · IT Portfolio</title>
+  <meta name="description" content="Kasif Khan: Computer Systems Technician graduate in Toronto, looking for help desk, desktop support and junior network roles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  HOW TO EDIT THIS PAGE
+  - Email, LinkedIn and GitHub are filled in. If your LinkedIn URL is different,
+    search for linkedin.com/in/ and change it everywhere.
+  - Northbridge progress: move items from "Up next" to "Done", and change the bar
+    (style="width: 22%") and the "2 of 9" text.
+  - When a planned project is done: change <span class="chip wait">Planned</span> to
+    <span class="chip up">Done</span> and replace the "Write-up coming soon" line with
+    <a class="textlink" href="https://github.com/kasif-khan/REPO-NAME">Read the write-up →</a>
+  - After you pass the CCNA, change "CCNA exam · Jan 2027" chips to "CCNA certified".
+-->
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">KK</span>
+      <span><b>Kasif Khan</b><small>Networking · IT Support · Toronto</small></span>
+    </a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/kasif-khan">LinkedIn</a></li>
+    </ul>
+    <span class="link-up"><i></i>Open to work</span>
+  </div>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div class="hero-grid">
+    <div class="panel hero-main">
+      <ul class="chips">
+        <li class="chip">Role: <b>Junior Network Technician</b> / <b>IT Support</b></li>
+        <li class="chip">Focus: <b>CCNA-level routing &amp; switching</b> + Layer 2 security</li>
+        <li class="chip">Ops: <b>Troubleshooting</b> + Windows Server / AD</li>
+      </ul>
+      <h1>I solve IT problems and build <span>networks that stay up.</span></h1>
+      <p class="lead">I'm a Computer Systems Technician graduate from George Brown College with Cisco CCNA training. I'm building a two-site company network in Packet Tracer and documenting it on GitHub, and I'm looking for my first role supporting users and networks in the GTA.</p>
+      <div class="actions">
+        <a class="pill primary" href="#projects">View projects →</a>
+        <a class="pill" href="#experience">Experience →</a>
+        <a class="pill" href="#contact">Contact →</a>
+        <a class="pill" href="resume.pdf">Resume <small>PDF</small></a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2 years</b><span>George Brown CST diploma, 4 semesters done in 2</span></div>
+        <div class="stat"><b>2 CCNA courses</b><span>Cisco NetAcad, Oct 2026 · exam Jan 2027</span></div>
+        <div class="stat"><b>IELTS 7.0</b><span>English · learning French</span></div>
+      </div>
+    </div>
+
+    <div class="panel hero-side">
+      <div class="topo">
+        <ul class="chips">
+          <li class="chip">Sites: <b>2</b></li>
+          <li class="chip">VLANs: <b>6</b></li>
+          <li class="chip">OSPF: <b class="ok">FULL</b></li>
+          <li class="chip">Ping: <b class="ok">4/4</b></li>
+        </ul>
+        <svg viewBox="0 0 520 300" role="img" aria-labelledby="topo-t">
+          <title id="topo-t">My Northbridge lab: an ISP, the HQ router and core switch with two access switches, and a branch router and switch</title>
+          <defs>
+            <radialGradient id="halo"><stop offset="0" stop-color="#8aa8ff" stop-opacity=".35"/><stop offset="1" stop-color="#8aa8ff" stop-opacity="0"/></radialGradient>
+          </defs>
+          <path class="wire" d="M260 88 L170 140"/>
+          <path class="wire" d="M170 140 L370 140"/>
+          <path class="wire" d="M170 140 L170 200"/>
+          <path class="wire ec" d="M166 202 L96 258"/><path class="wire ec" d="M174 202 L104 262"/>
+          <path class="wire ec" d="M166 202 L236 262"/><path class="wire ec" d="M174 202 L244 258"/>
+          <path class="wire" d="M370 140 L370 205"/>
+          <path class="wire" d="M370 205 L330 262"/>
+          <path class="wire" d="M370 205 L410 262"/>
+          <path id="route1" d="M100 260 L170 200 L170 140 L370 140 L370 205 L410 262" fill="none"/>
+          <path id="route2" d="M170 140 L260 88" fill="none"/>
+          <circle class="pkt" r="3.5"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion></circle>
+          <circle class="pkt" r="3.5"><animateMotion dur="4s" begin="2s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion></circle>
+          <circle class="pkt" r="3"><animateMotion dur="2.2s" begin=".6s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion></circle>
+
+          <circle class="halo" cx="260" cy="88" r="30"/><circle class="node" cx="260" cy="88" r="8"/>
+          <circle class="halo" cx="170" cy="140" r="28"/><circle class="node" cx="170" cy="140" r="8"/>
+          <circle class="halo" cx="370" cy="140" r="28"/><circle class="node" cx="370" cy="140" r="8"/>
+          <circle class="halo" cx="170" cy="200" r="30"/><circle class="node core" cx="170" cy="200" r="9"/>
+          <circle class="node" cx="100" cy="260" r="7"/>
+          <circle class="node" cx="240" cy="260" r="7"/>
+          <circle class="node" cx="370" cy="205" r="7"/>
+          <circle class="node" cx="330" cy="262" r="5"/>
+          <circle class="node" cx="410" cy="262" r="5"/>
+
+          <text x="276" y="84">ISP</text>
+          <text x="156" y="128" text-anchor="end">HQ-R1</text>
+          <text x="384" y="128">BR-R1</text>
+          <text x="186" y="196">HQ-Core</text>
+          <text x="100" y="286" text-anchor="middle">HQ-SW1</text>
+          <text x="240" y="286" text-anchor="middle">HQ-SW2</text>
+          <text x="384" y="209">BR-SW1</text>
+          <text x="370" y="286" text-anchor="middle">PCs</text>
+          <text class="site" x="24" y="200">HQ</text>
+          <text class="site" x="470" y="200">BRANCH</text>
+        </svg>
+      </div>
+
+      <div class="term" aria-label="Real output from my Northbridge lab">
+        <div class="bar"><i></i><i></i><i></i><span>northbridge-lab · Packet Tracer</span></div>
+<pre><span class="p">HQ-R1#</span> show ip ospf neighbor
+<span class="m">Neighbor ID   State   Interface</span>
+1.1.1.1       <span class="ok">FULL</span>    Gi0/0/0   <span class="m">HQ-Core</span>
+3.3.3.3       <span class="ok">FULL</span>    Gi0/0/2   <span class="m">BR-R1</span>
+
+<span class="p">Staff1&gt;</span> ping 10.2.10.11
+Reply from 10.2.10.11: TTL=125
+Sent = 4, Received = <span class="ok">4</span>, Lost = 0
+
+<span class="p">BR-R1#</span> show ip route | include E2
+O*E2  0.0.0.0/0 [110/1] via 10.0.0.5
+
+<span class="p">HQ-SW1#</span> show etherchannel summary
+Po1(<span class="ok">SU</span>)   LACP   Gi0/1(P) Gi0/2(P)
+
+<span class="p">HQ-SW1#</span> show vlan brief
+<span class="m">VLAN  Name            Ports</span>
+10    Staff           Fa0/1-10
+20    Guest           Fa0/11-19
+30    Voice
+99    Management
+999   Native-Unused   Fa0/20-24</pre>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <div class="sec-title"><h2>About</h2></div>
+    <div class="g2 about">
+      <div class="panel">
+        <h3>Snapshot</h3>
+        <ul class="bul">
+          <li>Graduated from <strong>George Brown College</strong> (Computer Systems Technician, April 2026), finishing the 4-semester program in <strong>2 years</strong>.</li>
+          <li>Completed Cisco NetAcad's <strong>CCNA: SRWE</strong> and <strong>CCNA: ENSA</strong> courses; CCNA exam planned for January 2027.</li>
+          <li>Hands-on with <strong>VLANs, STP, EtherChannel and OSPF</strong> in my own Packet Tracer lab.</li>
+          <li>Diploma labs in <strong>Windows Server, Active Directory, Linux</strong> and virtualization.</li>
+        </ul>
+        <ul class="chips"><li class="chip hl">Networking</li><li class="chip">Windows Server</li><li class="chip">Linux</li><li class="chip">Virtualization</li><li class="chip">Help Desk</li></ul>
+      </div>
+      <div class="panel">
+        <h3>What I bring</h3>
+        <ul class="bul">
+          <li><strong>Calm under pressure</strong> from serving 100+ guests a sitting in a busy restaurant.</li>
+          <li><strong>Step-by-step troubleshooting</strong>: check each layer, verify, then move on.</li>
+          <li><strong>Clear communication</strong> with people who aren't technical.</li>
+          <li><strong>Documentation habits</strong>: every lab gets diagrams, configs and a write-up.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-title"><h2>Skills</h2><span>From my diploma, Cisco courses and home lab</span></div>
+    <div class="g2">
+      <div class="panel">
+        <h3>Networking and security</h3>
+        <div class="skill-group">
+          <h4>Switching and routing</h4>
+          <ul class="chips"><li class="chip hl">VLANs + 802.1Q</li><li class="chip">STP / Rapid PVST+</li><li class="chip">EtherChannel (LACP)</li><li class="chip">Inter-VLAN routing</li><li class="chip">Static routing</li><li class="chip hl">OSPF</li><li class="chip">Subnetting / VLSM</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Services and security</h4>
+          <ul class="chips"><li class="chip">DHCP</li><li class="chip">DNS</li><li class="chip">NAT / PAT</li><li class="chip">ACLs</li><li class="chip">Port security</li><li class="chip">DHCP snooping</li><li class="chip">BPDU Guard</li><li class="chip">WPA2 / WPA3</li></ul>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Systems and support</h3>
+        <div class="skill-group">
+          <h4>Systems</h4>
+          <ul class="chips"><li class="chip hl">Windows Server</li><li class="chip">Active Directory</li><li class="chip">Group Policy</li><li class="chip">DNS / DHCP servers</li><li class="chip">Linux CLI</li><li class="chip">VMware</li><li class="chip">Hyper-V</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Tools and support</h4>
+          <ul class="chips"><li class="chip hl">Cisco IOS CLI</li><li class="chip">Packet Tracer</li><li class="chip">ping / tracert</li><li class="chip">ipconfig / nslookup</li><li class="chip">Troubleshooting</li><li class="chip">Customer service</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <div class="sec-title"><h2>Certifications and education</h2></div>
+    <div class="panel">
+      <ul class="chips" style="margin-bottom: 16px;">
+        <li class="chip hl">CCNA: Enterprise Networking, Security &amp; Automation</li>
+        <li class="chip hl">CCNA: Switching, Routing &amp; Wireless Essentials</li>
+        <li class="chip wait">CCNA 200-301 · exam Jan 2027</li>
+        <li class="chip">Computer Systems Technician Diploma · George Brown College</li>
+      </ul>
+      <p style="color: var(--soft); margin: 0;">I put my training to work in real builds: Northbridge uses the VLAN, STP, EtherChannel and OSPF skills from the CCNA courses, and my next projects build on the Windows Server and Linux labs from my diploma.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-title"><h2>Projects</h2><span>Each one gets a GitHub write-up with diagrams and configs</span></div>
+    <div class="panel feature">
+      <div>
+        <div class="top-row"><h3>Northbridge: two-site company network</h3><span class="chip up">In progress</span></div>
+        <div class="meta">Cisco Packet Tracer<i>•</i>HQ + branch + ISP</div>
+        <p>A small company network built the way a real network team would: separate VLANs for staff, guests, voice and management, redundant switch links, Layer 2 security, and OSPF routing between the sites and out to an ISP.</p>
+        <div class="progress">
+          <div class="row"><span>Phase A (HQ switching): done</span><span>Phase B: 2 of 9</span></div>
+          <div class="track"><div class="fill" style="width: 22%"></div></div>
+        </div>
+        <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Network Design</li><li class="chip">VLANs</li><li class="chip">EtherChannel</li><li class="chip">OSPF</li><li class="chip">Layer 2 Security</li></ul>
+        <a class="textlink" href="https://github.com/kasif-khan/northbridge">Read the write-up on GitHub →</a>
+      </div>
+      <div class="checklist">
+        <h4>Done</h4>
+        <ul class="done">
+          <li>6 VLANs and 802.1Q trunks</li>
+          <li>LACP EtherChannel uplinks</li>
+          <li>Rapid PVST+, PortFast, BPDU Guard</li>
+          <li>Port security and DHCP snooping</li>
+          <li>Inter-VLAN routing on a Catalyst 3650</li>
+          <li>Router-on-a-stick at the branch</li>
+          <li>Static routing, then OSPF</li>
+        </ul>
+        <h4>Up next</h4>
+        <ul class="todo">
+          <li>DHCP and Dynamic ARP Inspection</li>
+          <li>NAT/PAT and guest ACLs</li>
+          <li>SSH, NTP, Syslog, IPv6, wireless</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="g3">
+      <article class="panel project">
+        <div class="top-row"><h3>pfSense firewall and VPN</h3><span class="chip wait">Planned</span></div>
+        <div class="meta">VirtualBox<i>•</i>pfSense</div>
+        <p>A virtual firewall that separates users, servers and guests, with firewall rules and a remote-access VPN.</p>
+        <ul class="chips"><li class="chip">Firewall Rules</li><li class="chip">VPN</li><li class="chip">Segmentation</li></ul>
+        <span class="soon">Write-up coming soon</span>
+      </article>
+      <article class="panel project">
+        <div class="top-row"><h3>Active Directory + PowerShell onboarding</h3><span class="chip wait">Planned</span></div>
+        <div class="meta">Windows Server<i>•</i>PowerShell</div>
+        <p>A domain with OUs and Group Policy, plus a script that creates new users from a CSV file, like a real help desk onboarding task.</p>
+        <ul class="chips"><li class="chip">AD DS</li><li class="chip">GPO</li><li class="chip">Automation</li></ul>
+        <span class="soon">Write-up coming soon</span>
+      </article>
+      <article class="panel project">
+        <div class="top-row"><h3>Network monitoring with Zabbix</h3><span class="chip wait">Planned</span></div>
+        <div class="meta">Linux<i>•</i>Zabbix</div>
+        <p>A Zabbix server watching the lab's devices, with dashboards and alerts when a host goes down, the way a NOC tracks a network.</p>
+        <ul class="chips"><li class="chip">SNMP</li><li class="chip">Alerting</li><li class="chip">Dashboards</li></ul>
+        <span class="soon">Write-up coming soon</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-title"><h2>Experience</h2></div>
+    <div class="g2">
+      <article class="panel">
+        <h3>Messini — Server and Kitchen Helper</h3>
+        <div class="meta">Toronto, ON<i>•</i>Jan 2026 – Present<i>•</i>Part-time</div>
+        <ul class="bul">
+          <li>Serve guests in a <strong>25-table</strong> dine-in restaurant with <strong>100+ guests</strong> per sitting.</li>
+          <li>Juggle several urgent tasks at once to keep service on time.</li>
+          <li>Flag problems to servers, cooks and managers before they reach the customer.</li>
+        </ul>
+        <ul class="chips"><li class="chip">Customer Service</li><li class="chip">Prioritization</li><li class="chip">Teamwork</li></ul>
+      </article>
+      <article class="panel">
+        <h3>Camp Walden — Server and Kitchen Helper</h3>
+        <div class="meta">Palmer Rapids, ON<i>•</i>Jul 2025 – Sep 2025<i>•</i>Contract</div>
+        <ul class="bul">
+          <li>Served about <strong>1,000 campers and staff</strong> every day across breakfast, lunch, dinner and snacks.</li>
+          <li>Kept to a fixed, time-critical schedule with a small team.</li>
+          <li>Followed strict food safety and allergy procedures where accuracy mattered.</li>
+        </ul>
+        <ul class="chips"><li class="chip">Reliability</li><li class="chip">Procedures</li><li class="chip">Working Under Pressure</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <div class="sec-title"><h2>Leadership and education</h2></div>
+    <div class="g2">
+      <article class="panel">
+        <h3>Physics Project — Team Captain</h3>
+        <div class="meta">Kailali Multiple Campus, Dhangadhi, Nepal<i>•</i>2021</div>
+        <ul class="bul">
+          <li>Led a <strong>10-person team</strong> building a superconducting magnetic levitation experiment with liquid nitrogen, magnets and steel.</li>
+          <li>Wrote the thesis and procedure, sourced the materials, and guided assembly.</li>
+        </ul>
+        <ul class="chips"><li class="chip">Team Leadership</li><li class="chip">Planning</li><li class="chip">Documentation</li></ul>
+      </article>
+      <article class="panel">
+        <h3>George Brown College — Computer Systems Technician</h3>
+        <div class="meta">Toronto, ON<i>•</i>Graduated April 2026<i>•</i>Ontario College Diploma</div>
+        <ul class="bul">
+          <li>Completed the full <strong>4-semester program in 2 years</strong>.</li>
+          <li>Labs in networking, Windows Server, Linux, virtualization and IT security.</li>
+        </ul>
+        <ul class="chips"><li class="chip">Networking</li><li class="chip">Systems</li><li class="chip">Security</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-title"><h2>Contact</h2><span>Toronto, ON · open to help desk, desktop support and junior network roles</span></div>
+    <div class="panel">
+      <h3 style="margin-bottom: 12px;">Let's connect</h3>
+      <ul class="contact-list">
+        <li><b>Location:</b>Toronto, ON</li>
+        <li><b>Email:</b><a href="mailto:kasifwork4@gmail.com" id="email">kasifwork4@gmail.com</a></li>
+        <li><b>LinkedIn:</b><a href="https://www.linkedin.com/in/kasif-khan">linkedin.com/in/kasif-khan</a></li>
+        <li><b>GitHub:</b><a href="https://github.com/kasif-khan">github.com/kasif-khan</a></li>
+      </ul>
+      <div class="actions">
+        <button type="button" class="pill primary" id="copy-email">Copy email <small>kasifwork4@gmail.com</small></button>
+        <a class="pill" href="resume.pdf">Download resume <small>PDF</small></a>
+        <a class="pill" href="https://github.com/kasif-khan">GitHub <small>repos</small></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="panel">
+    <span>© 2026 Kasif Khan</span>
+    <span><a href="#top">Back to top</a> · <a href="mailto:kasifwork4@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const btn = document.getElementById('copy-email');
+  const label = btn.innerHTML;
+  btn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('kasifwork4@gmail.com');
+      btn.textContent = 'Copied ✓';
+    } catch (e) {
+      btn.textContent = 'Select the email above';
+    }
+    setTimeout(() => { btn.innerHTML = label; }, 2000);
+  });
+}
+</script>
+</body>
+</html>
