@@ -252,6 +252,32 @@ Po1(<span class="ok">SU</span>)   LACP   Gi0/1(P) Gi0/2(P)
       </figure>
     </div>
 
+    <div class="panel feature">
+      <div>
+        <div class="top-row"><h3>Lakeview: small-office network design</h3><span class="chip up">Done</span></div>
+        <div class="meta">Cisco Packet Tracer 9.0<i>•</i>12-person clinic<i>•</i>Dec 2026</div>
+        <p>A network for a fictional 12-person physio clinic with a $3,000 budget, designed the way an IT contractor would: requirements, an IP and VLAN plan, an equipment list the clinic could actually buy, a working build in Packet Tracer, and a rollout plan for install day.</p>
+        <div class="checklist" style="margin: 6px 0 18px;">
+          <h4>What I delivered</h4>
+          <ul class="done">
+            <li>VLANs for Staff, Voice, Printers, Guest and Management</li>
+            <li>Router-on-a-stick with DHCP pools and PAT to the internet</li>
+            <li>Voice VLAN on desk ports, PortFast, unused ports shut down</li>
+            <li>Staff and Guest Wi-Fi (WPA2) with an ACL that keeps patients off internal networks</li>
+            <li>Equipment list and costs: about $2,760 CAD, under budget</li>
+            <li>Step-by-step rollout and handover plan</li>
+          </ul>
+        </div>
+        <p style="font-size: 14px;"><strong>Troubleshooting story:</strong> every PC got a 169.254 address. The MAC table showed no router on the uplink, and <code>show cdp neighbors</code> proved the router's cables were swapped. Re-cabling fixed it.</p>
+        <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Network Design</li><li class="chip">VLANs</li><li class="chip">Router-on-a-stick</li><li class="chip">DHCP</li><li class="chip">NAT/PAT</li><li class="chip">ACLs</li><li class="chip">Wi-Fi</li><li class="chip">Budgeting</li></ul>
+        <a class="textlink" href="https://github.com/kasif-khan/lakeview-office-network">Read the design and screenshots on GitHub →</a>
+      </div>
+      <figure class="shot">
+        <a href="https://github.com/kasif-khan/lakeview-office-network"><img src="lakeview-topology.png" alt="Lakeview clinic network topology in Cisco Packet Tracer" loading="lazy"></a>
+        <figcaption>Clinic topology: office router, switch, two access points, PCs, phones and printer</figcaption>
+      </figure>
+    </div>
+
     <div class="g3">
       <article class="panel project">
         <div class="top-row"><h3>pfSense firewall and VPN</h3><span class="chip wait">Planned</span></div>
