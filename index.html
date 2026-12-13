@@ -200,7 +200,7 @@ Po1(<span class="ok">SU</span>)   LACP   Gi0/1(P) Gi0/2(P)
         </div>
         <div class="skill-group">
           <h4>Cloud and DevOps (diploma coursework)</h4>
-          <ul class="chips"><li class="chip hl">AWS EC2</li><li class="chip">Jenkins CI/CD</li><li class="chip">Docker</li><li class="chip">Network automation</li></ul>
+          <ul class="chips"><li class="chip hl">AWS EC2</li><li class="chip">Jenkins CI/CD</li><li class="chip">Docker</li><li class="chip">Python scripting</li><li class="chip">Network automation</li></ul>
         </div>
         <div class="skill-group">
           <h4>Tools and support</h4>
@@ -270,34 +270,58 @@ Po1(<span class="ok">SU</span>)   LACP   Gi0/1(P) Gi0/2(P)
         </div>
         <p style="font-size: 14px;"><strong>Troubleshooting story:</strong> every PC got a 169.254 address. The MAC table showed no router on the uplink, and <code>show cdp neighbors</code> proved the router's cables were swapped. Re-cabling fixed it.</p>
         <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Network Design</li><li class="chip">VLANs</li><li class="chip">Router-on-a-stick</li><li class="chip">DHCP</li><li class="chip">NAT/PAT</li><li class="chip">ACLs</li><li class="chip">Wi-Fi</li><li class="chip">Budgeting</li></ul>
-        <a class="textlink" href="https://github.com/kasif-khan/lakeview-office-network">Read the design and screenshots on GitHub →</a>
+        <a class="textlink" href="https://github.com/kasif-khan/Lakeview-office-network">Read the design and screenshots on GitHub →</a>
       </div>
       <figure class="shot">
-        <a href="https://github.com/kasif-khan/lakeview-office-network"><img src="lakeview-topology.png" alt="Lakeview clinic network topology in Cisco Packet Tracer" loading="lazy"></a>
+        <a href="https://github.com/kasif-khan/Lakeview-office-network"><img src="lakeview-topology.png" alt="Lakeview clinic network topology in Cisco Packet Tracer" loading="lazy"></a>
         <figcaption>Clinic topology: office router, switch, two access points, PCs, phones and printer</figcaption>
+      </figure>
+    </div>
+
+    <div class="panel feature">
+      <div>
+        <div class="top-row"><h3>NetPulse: Python network health checker</h3><span class="chip up">Done</span></div>
+        <div class="meta">Python 3<i>•</i>Standard library only<i>•</i>Dec 2026</div>
+        <p>A script that reads a list of devices from a CSV file, pings each one, checks whether its service port answers, times the response, and saves a time-stamped report that opens in Excel. Adding a device takes one line in the CSV, with no code changes.</p>
+        <div class="checklist" style="margin: 6px 0 18px;">
+          <h4>What it does</h4>
+          <ul class="done">
+            <li>ICMP ping with a 1-second timeout to show UP or DOWN</li>
+            <li>TCP port check (SSH, DNS, web) with response time in ms</li>
+            <li>Timeouts and error handling, so one dead device never crashes the run</li>
+            <li>Time-stamped CSV report for a history of every run</li>
+          </ul>
+        </div>
+        <p style="font-size: 14px;"><strong>Key finding:</strong> my home router answered ping but port 80 was <strong>CLOSED</strong>. Ping alone would have said "all good", which is why service checks matter.</p>
+        <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Python</li><li class="chip">Network Automation</li><li class="chip">ICMP</li><li class="chip">TCP</li><li class="chip">CSV Reporting</li></ul>
+        <a class="textlink" href="https://github.com/kasif-khan/NetPulse">Read the code and write-up on GitHub →</a>
+      </div>
+      <figure class="shot">
+        <a href="https://github.com/kasif-khan/NetPulse"><img src="netpulse-report.png" alt="NetPulse output showing devices UP or DOWN, ports OPEN or CLOSED, and the saved report" loading="lazy"></a>
+        <figcaption>Real run: UP/DOWN, port OPEN/CLOSED with timing, report saved</figcaption>
       </figure>
     </div>
 
     <div class="g3">
       <article class="panel project">
-        <div class="top-row"><h3>pfSense firewall and VPN</h3><span class="chip wait">Planned</span></div>
-        <div class="meta">VirtualBox<i>•</i>pfSense</div>
-        <p>A virtual firewall that separates users, servers and guests, with firewall rules and a remote-access VPN.</p>
-        <ul class="chips"><li class="chip">Firewall Rules</li><li class="chip">VPN</li><li class="chip">Segmentation</li></ul>
+        <div class="top-row"><h3>SkyLink: AWS cloud network</h3><span class="chip wait">Planned</span></div>
+        <div class="meta">AWS<i>•</i>VPC<i>•</i>VPN</div>
+        <p>A cloud network in AWS with public and private subnets, security groups and routing, connected back to my home lab over a site-to-site VPN.</p>
+        <ul class="chips"><li class="chip">AWS VPC</li><li class="chip">Subnets</li><li class="chip">Site-to-site VPN</li></ul>
         <span class="soon">Write-up coming soon</span>
       </article>
       <article class="panel project">
-        <div class="top-row"><h3>Active Directory + PowerShell onboarding</h3><span class="chip wait">Planned</span></div>
+        <div class="top-row"><h3>Perimeter: firewall and VPN</h3><span class="chip wait">Planned</span></div>
+        <div class="meta">pfSense<i>•</i>VirtualBox</div>
+        <p>A virtual firewall that separates users, servers and guests, with firewall rules, NAT and a remote-access VPN.</p>
+        <ul class="chips"><li class="chip">Firewall Rules</li><li class="chip">Segmentation</li><li class="chip">VPN</li></ul>
+        <span class="soon">Write-up coming soon</span>
+      </article>
+      <article class="panel project">
+        <div class="top-row"><h3>Corpdesk: Active Directory help desk lab</h3><span class="chip wait">Planned</span></div>
         <div class="meta">Windows Server<i>•</i>PowerShell</div>
-        <p>A domain with OUs and Group Policy, plus a script that creates new users from a CSV file, like a real help desk onboarding task.</p>
-        <ul class="chips"><li class="chip">AD DS</li><li class="chip">GPO</li><li class="chip">Automation</li></ul>
-        <span class="soon">Write-up coming soon</span>
-      </article>
-      <article class="panel project">
-        <div class="top-row"><h3>Network monitoring with Zabbix</h3><span class="chip wait">Planned</span></div>
-        <div class="meta">Linux<i>•</i>Zabbix</div>
-        <p>A Zabbix server watching the lab's devices, with dashboards and alerts when a host goes down, the way a NOC tracks a network.</p>
-        <ul class="chips"><li class="chip">SNMP</li><li class="chip">Alerting</li><li class="chip">Dashboards</li></ul>
+        <p>A Windows domain with OUs and Group Policy, plus PowerShell that onboards new users from a CSV file, like a real help desk task.</p>
+        <ul class="chips"><li class="chip">AD DS</li><li class="chip">Group Policy</li><li class="chip">PowerShell</li></ul>
         <span class="soon">Write-up coming soon</span>
       </article>
     </div>
