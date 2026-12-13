@@ -202,3 +202,9 @@ footer a { color: var(--blue-2); text-decoration: none; }
 }
 .top-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 4px; }
 .top-row .chip { flex: none; }
+
+/* Northbridge topology screenshot */
+.shot { margin: 0; align-self: start; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.shot figcaption { margin-top: 10px; font: 12px var(--mono); color: var(--dim); }
+.feature code { font: 13px var(--mono); color: var(--mint); }

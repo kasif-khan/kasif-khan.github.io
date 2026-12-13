@@ -27,8 +27,6 @@
   HOW TO EDIT THIS PAGE
   - Email, LinkedIn and GitHub are filled in. If your LinkedIn URL is different,
     search for linkedin.com/in/ and change it everywhere.
-  - Northbridge progress: move items from "Up next" to "Done", and change the bar
-    (style="width: 22%") and the "2 of 9" text.
   - When a planned project is done: change <span class="chip wait">Planned</span> to
     <span class="chip up">Done</span> and replace the "Write-up coming soon" line with
     <a class="textlink" href="https://github.com/kasif-khan/REPO-NAME">Read the write-up →</a>
@@ -230,34 +228,30 @@ Po1(<span class="ok">SU</span>)   LACP   Gi0/1(P) Gi0/2(P)
     <div class="sec-title"><h2>Projects</h2><span>Each one gets a GitHub write-up with diagrams and configs</span></div>
     <div class="panel feature">
       <div>
-        <div class="top-row"><h3>Northbridge: two-site company network</h3><span class="chip up">In progress</span></div>
-        <div class="meta">Cisco Packet Tracer<i>•</i>HQ + branch + ISP</div>
-        <p>A small company network built the way a real network team would: separate VLANs for staff, guests, voice and management, redundant switch links, Layer 2 security, and OSPF routing between the sites and out to an ISP.</p>
-        <div class="progress">
-          <div class="row"><span>Phase A (HQ switching): done</span><span>Phase B: 2 of 9</span></div>
-          <div class="track"><div class="fill" style="width: 22%"></div></div>
+        <div class="top-row"><h3>Northbridge: two-site company network</h3><span class="chip up">Done</span></div>
+        <div class="meta">Cisco Packet Tracer 9.0<i>•</i>HQ + branch + ISP<i>•</i>Dec 2026</div>
+        <p>A small company network built the way a real network team would: separate VLANs for staff, guests, voice and management, redundant switch links, Layer 2 security, OSPF between the sites, and internet access through an ISP. I typed every config myself and proved each one with <code>show</code> commands and test pings, with 25 screenshots on GitHub.</p>
+        <div class="checklist" style="margin: 6px 0 18px;">
+          <h4>What I configured</h4>
+          <ul class="done">
+            <li>6 VLANs, 802.1Q trunks and LACP EtherChannel</li>
+            <li>Rapid PVST+ with a chosen root, PortFast, BPDU Guard</li>
+            <li>Inter-VLAN routing on a Catalyst 3650, router-on-a-stick at the branch</li>
+            <li>Static routing, then single-area OSPF with a default route</li>
+            <li>Central DHCP with relays, DHCP snooping and Dynamic ARP Inspection</li>
+            <li>PAT to the internet and a named ACL that blocks Guest from internal networks</li>
+            <li>SSH v2 only, NTP and Syslog to a management server</li>
+            <li>IPv6 dual stack and WPA2 wireless with one SSID per VLAN</li>
+          </ul>
         </div>
-        <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Network Design</li><li class="chip">VLANs</li><li class="chip">EtherChannel</li><li class="chip">OSPF</li><li class="chip">Layer 2 Security</li></ul>
-        <a class="textlink" href="https://github.com/kasif-khan/northbridge">Read the write-up on GitHub →</a>
+        <p style="font-size: 14px;">The write-up also covers <strong>5 real problems I troubleshot</strong>, like DHCP replies dropped by snooping on an untrusted EtherChannel and a branch with no internet because of a missing <code>ip nat inside</code>.</p>
+        <ul class="chips" style="margin-bottom: 18px;"><li class="chip hl">Network Design</li><li class="chip">VLANs</li><li class="chip">EtherChannel</li><li class="chip">OSPF</li><li class="chip">NAT/PAT</li><li class="chip">ACLs</li><li class="chip">Layer 2 Security</li><li class="chip">IPv6</li></ul>
+        <a class="textlink" href="https://github.com/kasif-khan/northbridge">Read the write-up and screenshots on GitHub →</a>
       </div>
-      <div class="checklist">
-        <h4>Done</h4>
-        <ul class="done">
-          <li>6 VLANs and 802.1Q trunks</li>
-          <li>LACP EtherChannel uplinks</li>
-          <li>Rapid PVST+, PortFast, BPDU Guard</li>
-          <li>Port security and DHCP snooping</li>
-          <li>Inter-VLAN routing on a Catalyst 3650</li>
-          <li>Router-on-a-stick at the branch</li>
-          <li>Static routing, then OSPF</li>
-        </ul>
-        <h4>Up next</h4>
-        <ul class="todo">
-          <li>DHCP and Dynamic ARP Inspection</li>
-          <li>NAT/PAT and guest ACLs</li>
-          <li>SSH, NTP, Syslog, IPv6, wireless</li>
-        </ul>
-      </div>
+      <figure class="shot">
+        <a href="https://github.com/kasif-khan/northbridge"><img src="northbridge-topology.png" alt="Northbridge final two-site topology in Cisco Packet Tracer" loading="lazy"></a>
+        <figcaption>Final topology: HQ campus, branch, ISP, servers and wireless</figcaption>
+      </figure>
     </div>
 
     <div class="g3">
